@@ -1,0 +1,7 @@
+Machine learning is a subset of artificial intelligence that focuses on building systems that learn from data.
+Instead of being explicitly programmed to perform a task, a machine learning algorithm uses statistical models to make predictions or decisions.
+Deep learning is a type of machine learning based on artificial neural networks.
+Data science involves extracting knowledge from data using scientific methods.
+Machine learning algorithms build a mathematical model based on sample data, known as training data.
+The field of machine learning is closely related to computational statistics.
+Supervised learning and unsupervised learning are two main types of machine learning approaches.

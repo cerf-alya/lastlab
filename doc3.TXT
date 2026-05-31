@@ -1,0 +1,8 @@
+Data analysis is the process of inspecting, cleansing, transforming, and modeling data.
+The goal of data analysis is to discover useful information, inform conclusions, and support decision-making.
+Statistical analysis is a core component of data science.
+Big data refers to datasets that are too large or complex for traditional data-processing software.
+Data visualization helps in understanding patterns and trends in data.
+Machine learning models are often evaluated using statistical metrics.
+Predictive analytics uses data, statistical algorithms, and machine learning techniques.
+Effective data management is essential for successful data analysis projects.
